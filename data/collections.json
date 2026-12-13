@@ -1,3 +1,4 @@
+
 {
   "collections": [
     {
@@ -207,17 +208,19 @@
       "title": "心機",
       "english": "Double Shuffle",
       "type": "fanfiction",
-      "status": "planned",
-      "url": null,
-      "summary": "《心機》（Double Shuffle）相關作品。",
+      "status": "online",
+      "url": "https://april-showers-bring-may-flowers.pages.dev/",
+      "summary": "收錄《苦盡未必甘來》系列衍生創作，提供專屬配樂與完整閱讀體驗。",
       "aliases": [
         "心機",
         "心机",
         "SHIN JI: Double Shuffle",
         "Double Shuffle",
-        "Xin Ji"
+        "Xin Ji",
+        "苦盡未必甘來",
+        "苦盡甘來未必來"
       ],
-      "chaptersSource": null,
+      "chaptersSource": "shin-ji",
       "accent": "rose"
     },
     {
